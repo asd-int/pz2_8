@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<table border="1">
+    <thead>
+        <tr>
+            <th>Название</th>
+            <th>Кол-во сезонов</th>
+            <th>Кол-во серий</th>
+            <th>Рейтинг</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for item in my_serials %}
+        <tr>
+            <td>{{ item.name }}</td>
+            <td>{{ item.seasons }}</td>
+            <td>{{ item.series }}</td>
+            <td>{{ item.raiting }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+</body>
+</html>
